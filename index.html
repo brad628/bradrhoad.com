@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src 'self' data: blob:;font-src data:;connect-src 'self';base-uri 'none';form-action 'none'">
+<meta name="description" content="Press the button.">
+<link rel="canonical" href="https://bradrhoad.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23120e0b'/%3E%3Cpath d='M7 16l9-7.6 9 7.6M9.6 14v9.6h12.8V14' fill='none' stroke='%23ffd9ad' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:title" content="Brad Rhoad">
+<meta property="og:description" content="Press the button.">
+<meta property="og:url" content="https://bradrhoad.com/">
+<meta property="og:image" content="https://bradrhoad.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<title>Brad Rhoad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<style>
+/* Jost, SIL Open Font License 1.1, copyright 2020 The Jost Project Authors. Only the letters used here. */
+@font-face{font-family:Jost;font-weight:300;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:Jost;font-weight:400;src:url(data:font/woff2;base64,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) format("woff2")}
+:root{color-scheme:dark}
+html,body{height:100%;margin:0;background:#000;overflow:hidden}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#air{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#home{position:fixed;left:50%;top:50%;width:104px;height:104px;margin:-52px;padding:0;border-radius:50%;border:1px solid rgb(255 214 170/.34);background:rgb(18 14 11/.55);color:#ffd9ad;cursor:pointer;display:grid;place-items:center;transition:transform 1.5s cubic-bezier(.6,0,.15,1),border-color .8s,background .8s,opacity .8s;-webkit-tap-highlight-color:transparent}
+#home::before{content:"";position:absolute;inset:-1px;border-radius:50%;box-shadow:0 0 44px 4px rgb(255 170 90/.5);opacity:.35;animation:breathe 4.2s ease-in-out infinite}
+#home svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;position:relative}
+#home:hover{border-color:rgb(255 214 170/.8)}
+#home:focus-visible{outline:2px solid #ffd9ad;outline-offset:6px}
+.on #home{transform:translateY(calc(50vh - 80px)) scale(.54);background:rgb(10 9 9/.35);opacity:.75}
+@supports(height:1dvh){.on #home{transform:translateY(calc(50dvh - 80px)) scale(.54)}}
+.on #home::before{animation:none;opacity:0}
+.on #home:hover{opacity:1}
+#door{position:fixed;visibility:hidden;border-radius:4px;-webkit-tap-highlight-color:transparent}
+.on #door{visibility:visible}
+#door:focus-visible{outline:2px solid #ffd9ad;outline-offset:2px}
+#in{position:absolute;top:50%;transform:translateY(-54%);font:400 20px/1 Jost,sans-serif;letter-spacing:.06em;color:#fff1de;text-shadow:0 0 4px rgb(255 205 145/.95),0 0 14px rgb(255 165 85/.9),0 0 30px rgb(255 150 70/.6);opacity:0;transition:opacity .7s;pointer-events:none}
+#door.lit #in{opacity:1;transition-duration:.35s}
+#made{position:fixed;left:0;right:0;bottom:16px;margin:0;text-align:center;font:400 13px/1.2 Jost,sans-serif;letter-spacing:.06em;color:#ffe3c2;opacity:0;pointer-events:none}
+.plain.on #made{opacity:.9}
+@media(max-height:480px){.on #home{transform:translateY(calc(50vh - 58px)) scale(.5)}}
+@media(hover:none){#in{transition-duration:2s}}
+@keyframes breathe{50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){#home{transition-duration:.01s}#home::before{animation:none;opacity:.7}}
+</style>
+</head>
+<body>
+<canvas id="view" aria-hidden="true"></canvas>
+<canvas id="air" aria-hidden="true"></canvas>
+<a id="door" href="https://www.linkedin.com/in/bradrhoad" target="_blank" rel="noopener" aria-label="Brad Rhoad on LinkedIn"><span id="in" aria-hidden="true">in</span></a>
+<button id="home" aria-label="Turn on the house" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15.5 16 6l11 9.5M8 13.2V26h16V13.2M13.5 26v-7h5v7"/></svg></button>
+<p id="made">Designed by Brad Rhoad. Built with Claude.</p>
+<script>
+{
+// Each light in the house is its own picture. The page adds them together, the way real light adds up.
+const ORDER=['path','soffit','stone','fire','living','dining','upper','wing','trees','dusk'];
+const DELAY=[0,1100,2300,3300,4200,5100,6100,7000,8000,9200],RISE=[900,1500,1700,1200,1000,1000,1100,1300,2400,5200];
+// The front door is one more picture, revealed from its left edge as it opens.
+const N=ORDER.length,LAYERS=[...ORDER,'door'],M=N+1,AJAR=.36,DOOR={wide:[.7458,.7632,.507,.627],tall:[.7945,.8269,.505,.5613]},
+// Where the fire sits in each picture: start and length of the burner, height of 30 cm, and the post in front. Then the same for its reflection.
+FIRE={wide:[.2979,.6135,.04946,-.00142,.00012,-.01835,.32365,.32771],tall:[-.06023,.55342,.08665,-.00044,.0006,-.0085,-.0407,-.0335]},
+GLOW={wide:[.2971,.72716,.04968,-.00401,-.00012,.0185,.32284,.32692],tall:[-.06417,.60635,.08732,-.00136,-.0006,.0087,-.0452,-.0379]},
+// The pool's far and right edges
+POOL={wide:[-.00342,.70063,.78171,.65323,1.04208,.70486],tall:[-.64888,.59305,.80762,.57615,1.23831,.61926]},root=document.documentElement,cv=document.getElementById('view'),btn=document.getElementById('home'),door=document.getElementById('door');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const level=new Float32Array(M),want=new Array(M).fill(0),from=new Float32Array(M),begin=new Float64Array(M),dur=new Float64Array(M),shown=new Float32Array(M);
+let on=false,sets={},now=null,raf=0;
+const gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'high-performance'});
+const kind=()=>innerWidth/innerHeight<1?'tall':'wide';
+if(!gl){cv.remove();root.classList.add('plain');btn.onclick=()=>{on=!on;root.classList.toggle('on',on);document.body.style.background=on?`#000 url(img/${kind()}-all.jpg) center/cover`:'#000'}}
+else{
+const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};
+const program=f=>{const p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,'attribute vec2 p;varying vec2 v;void main(){v=p;gl_Position=vec4(p,0.,1.);}'));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,'precision highp float;varying vec2 v;'+f));gl.bindAttribLocation(p,0,'p');gl.linkProgram(p);const c={};return{p,u:n=>c[n]??=gl.getUniformLocation(p,n)}};
+const CODE=`vec3 d(vec3 c){return pow(c,vec3(2.4))*6.;}`;
+const FLAMES=`uniform float ft;
+float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
+float fb3(vec2 p){return ns(p)*.55+ns(p*2.1+7.)*.3+ns(p*4.3+3.)*.15;}
+float cr(vec2 a,vec2 b){return a.x*b.y-a.y*b.x;}
+// Gas flames: tongues that sway, stretch and break up as they rise
+vec4 fl(vec2 q,float k,float m){float h=q.y;q.x+=(ns(vec2(q.x*1.3+k,ft*.7))-.5)*.55*h+(ns(vec2(q.x*4.+k,h*2.5-ft*2.6))-.5)*.16*h;
+float e=smoothstep(0.,.45,q.x)*smoothstep(4.67,4.2,q.x),H=(.3+.85*pow(ns(vec2(q.x*2.4+k,ft*1.5)),1.3)+.22*ns(vec2(q.x*6.+k,ft*3.4)))*(.35+.65*e)*m;
+float a=1.-h/H+(fb3(vec2(q.x*4.6+k,h*3.4-ft*2.9))-.5)*.95;a*=smoothstep(-.03,.03,h);float b=smoothstep(.06,.55,a)*e;
+return b*vec4(mix(vec3(1.5,.2,.012),vec3(3.1,1.1,.16),smoothstep(.45,1.2,a))*mix(.6,1.,smoothstep(0.,.13,h)),1.);}
+vec4 fire(vec2 u,vec4 a,vec4 b){vec2 p=u-a.xy,X=a.zw,Y=b.xy;float D=cr(X,Y);vec2 q=vec2(cr(p,Y)/D,cr(X,p)/D);if(q.x<0.||q.x>1.||q.y<-.05||q.y>1.5)return vec4(0.);
+float post=1.-smoothstep(b.z-.0004,b.z+.0002,u.x)*(1.-smoothstep(b.w-.0002,b.w+.0004,u.x));q.x*=4.67;return(fl(q-vec2(0.,.05),31.,.95)*.6+fl(q,3.,.85))*post;}
+vec3 burn(vec3 x,vec4 z,float w){return x*(1.-min(1.,z.a)*.82*min(1.,w*1.2))+z.rgb*w;}`;
+// First pass: add up the lights, with the pool as a perfect mirror
+const LIT=program(`uniform vec2 dr;uniform vec4 ga,gb;uniform float w[${M}];${LAYERS.map((_,i)=>`uniform sampler2D s${i};`).join('')}${CODE}${FLAMES}
+void main(){vec2 u=vec2(.5+v.x*.5,.5-v.y*.5);vec3 x=vec3(0.);
+float k=(u.x-dr.x)/(dr.y-dr.x),o=w[${N}];x+=d(texture2D(s${N},u).rgb)*(k>-.12&&k<1.12?1.-smoothstep(o*1.2-.1,o*1.2+.001,k):o)*step(.001,o);
+${ORDER.map((_,i)=>`x+=d(texture2D(s${i},u).rgb)*w[${i}];`).join('')}
+x=burn(x,fire(u,ga,gb)*.75,w[3]);
+gl_FragColor=vec4(pow(min(x/6.,1.),vec3(1./2.4))+(h1(gl_FragCoord.xy+ft)-.5)/255.*step(.0001,x.r+x.g+x.b),1.);}`);
+// Second pass: every point of water has a slope. Bounce the line of sight off it, and see which part of the house it meets.
+const WAVES=20,DROPS=6,WATER=program(`uniform sampler2D pic,words;uniform vec3 say;uniform float loud;uniform vec2 fit,pe[3];uniform vec4 fa,fb,wv[${WAVES}];uniform vec3 C,R,U,F,drop[${DROPS}];uniform float hit[${DROPS}];uniform vec2 T;uniform float fw,rough,px,gust;${CODE}${FLAMES}
+vec3 see(vec2 u){return d(texture2D(pic,vec2(u.x,1.-u.y)).rgb);}
+vec2 bounce(vec3 P,vec3 e,vec2 s){vec3 r=reflect(e,normalize(vec3(-s,1.)));r.y=max(r.y,.08);r.z=max(r.z,.002);vec3 q=P+r*((-1.-P.y)/r.y);q.z=-.06-q.z;q-=C;float z=dot(q,F);return vec2(.5+.5*dot(q,R)/(z*T.x),.5-.5*dot(q,U)/(z*T.y));}
+void main(){vec2 u=vec2(.5+v.x*.5*fit.x,.5-v.y*.5*fit.y);
+vec2 l0=normalize(pe[1]-pe[0]),l1=normalize(pe[2]-pe[1]);float far=cr(l0,u-pe[0]),side=cr(l1,u-pe[1]),pool=smoothstep(0.,.002,far)*smoothstep(0.,.002,side);
+vec3 x=see(u);vec2 sway=vec2(0.);
+if(pool>0.){
+ vec3 e=normalize(F+R*(u.x-.5)*2.*T.x+U*(.5-u.y)*2.*T.y);float D=(-.03-C.z)/e.z;vec3 P=C+e*D;vec2 g=normalize(e.xy),s=vec2(0.),swell=vec2(0.);
+ float fy=D*D/(C.z*px),fx=D/px,calm=gust*(.5+.95*ns(P.xy*.23+vec2(ft*.05,-ft*.07))),left=0.;
+ for(int i=0;i<${WAVES};i++){vec4 a=wv[i];float ky=dot(a.xy,g)*fy,kx=cr(g,a.xy)*fx,m=exp(-.35*(ky*ky+kx*kx));vec2 o=normalize(a.xy)*a.w*m*cos(dot(a.xy,P.xy)+a.z);s+=o;swell+=o*min(1.,9./dot(a.xy,a.xy));left+=a.w*a.w*(1.-m*m)*.5;}
+ s*=calm;swell*=calm;vec2 still=s;float sd=sqrt(left)*calm+rough;
+ for(int i=0;i<${DROPS};i++){vec3 q=drop[i];if(q.z>0.){vec2 o=P.xy-q.xy;float r=length(o)+.001,b=(r-q.z*.62)/(.22+q.z*.07);s+=o/r*.13*hit[i]*exp(-b*b-q.z*.62)*min(1.,q.z*5.)*sin((r-q.z*.62)*17.)*exp(-pow(17.*fy*.35,2.));}}
+ swell+=(s-still)*.3;sway=vec2(dot(swell,R.xy),dot(swell,g));
+ float f0=pow(1.-max(-e.z,0.),5.),W=0.;vec3 c=vec3(0.);
+ for(int j=-6;j<=6;j++){float a=(float(j)+(h1(gl_FragCoord.xy+fract(ft)*37.)-.5)*.55)/6.,w=exp(-a*a*1.6);vec2 t=s+g*a*sd*1.7;vec2 q=bounce(P,e,t);float y=cr(l0,q-pe[0]);if(y<.004)q.y+=.004-y;
+  float f=pow(1.-clamp(dot(-e,normalize(vec3(-t,1.))),0.,1.),5.);c+=see(clamp(q,.001,.999))*w*clamp((.02+.98*f)/(.02+.98*f0),.45,1.6);W+=w;}
+ x=mix(x,c/W*.76,pool);}
+// The words are light under the water, so the same waves bend them
+vec2 k=v*.5+.5;k+=clamp(sway,-.05,.05)*vec2(.16,.16*say.z)*smoothstep(0.,.16,k.y+.05);
+if(k.y<say.x){vec3 t=texture2D(words,vec2(k.x,1.-k.y/say.x)).rgb;x+=vec3(.8,.61,.42)*t.g*loud;}
+x=burn(x,fire(u,fa,fb),fw);
+x=clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);x=pow(x,vec3(1./2.2));
+gl_FragColor=vec4(x+(h1(gl_FragCoord.xy*.7+1.)-.5)/150.*step(.0001,x.r+x.g+x.b),1.);}`);
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+gl.useProgram(LIT.p);LAYERS.forEach((_,i)=>gl.uniform1i(LIT.u('s'+i),i));gl.useProgram(WATER.p);gl.uniform1i(WATER.u('pic'),14);gl.uniform1i(WATER.u('words'),13);
+const pic=gl.createTexture(),fbo=gl.createFramebuffer();let PW=0,PH=0;
+const canvasFor=(w,h)=>{if(w===PW&&h===PH)return;PW=w;PH=h;gl.activeTexture(gl.TEXTURE14);gl.bindTexture(gl.TEXTURE_2D,pic);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,pic,0)};
+// The credit lies in the water under the button
+const STRIP=220,ink=gl.createTexture(),said=[{v:0,want:0,from:0,t:0,ms:1}];let strip=0;
+const say=(i,to,delay,ms)=>Object.assign(said[i],{want:to,from:said[i].v,t:performance.now()+delay,ms});
+const write=()=>{const r=Math.min(devicePixelRatio||1,2),c=document.createElement('canvas'),g=c.getContext('2d'),W=innerWidth,H=Math.min(STRIP,innerHeight);c.width=Math.round(W*r);c.height=Math.round(H*r);g.scale(r,r);g.fillStyle='#000';g.fillRect(0,0,W,H);g.globalCompositeOperation='lighter';g.textBaseline='middle';
+ const line=(text,font,gap,y,color)=>{g.font=font;const w=[...text].map(l=>g.measureText(l).width+gap);let x=(W-w.reduce((a,b)=>a+b)+gap)/2;g.fillStyle=color;[...text].forEach((l,i)=>{g.fillText(l,x,y);x+=w[i]})};
+ const low=innerHeight<=480;line('Designed by Brad Rhoad. Built with Claude.',`400 ${W<600?13:15}px Jost,sans-serif`,.9,low?H-16:H-26,'#0f0');
+ strip=H/innerHeight;gl.activeTexture(gl.TEXTURE13);gl.bindTexture(gl.TEXTURE_2D,ink);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,c);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);wake()};
+Promise.all(['300 20px Jost','400 20px Jost'].map(f=>document.fonts.load(f,'Brad'))).then(write,write);
+// Where each picture was taken from, in meters
+const CAMERA={wide:{C:[-7.2,-22.5,1.9],R:[.94548,-.32567,0],U:[-.01367,-.0397,.99912],F:[.32538,.94465,.04198],T:[.73469,.41327]},tall:{C:[.2,-19.5,1.8],R:[.98058,-.19612,0],U:[-.01181,-.05906,.99818],F:[.19576,.9788,.06023],T:[.55385,1.10769]}};
+// A light breeze: many small waves, each with its own length, heading and true speed, played in slow motion
+const SLOPE=.018,SLOW=.5,rnd=(s=>()=>(s=Math.imul(s^s>>>15,1|s),s=s+Math.imul(s^s>>>7,61|s)^s,((s^s>>>14)>>>0)/4294967296))(20261224);
+const sea=Array.from({length:WAVES},(_,i)=>{const len=.2*13**((i+rnd()*.8)/WAVES),k=6.2832/len,a=-1.9+(rnd()+rnd()+rnd()-1.5)*1.5;return{x:k*Math.cos(a),y:k*Math.sin(a),p:rnd()*6.283,o:Math.sqrt(9.81*k+.000073*k**3)*SLOW,a:len**.2*(.6+rnd()*.8)}});
+{const q=Math.sqrt(sea.reduce((t,w)=>t+w.a*w.a/2,0));sea.forEach(w=>w.a*=SLOPE/q)}
+const wv=new Float32Array(WAVES*4),drops=new Float32Array(DROPS*3),fell=new Array(DROPS).fill(0),hits=new Float32Array(DROPS);let nextDrop=0;
+const load=k=>sets[k]??={ready:new Array(M).fill(false),tex:[],px:[],ar:1,all:LAYERS.forEach((n,i)=>{
+ fetch(`img/${k}-${n}.webp`).then(r=>r.blob()).then(b=>createImageBitmap(b)).then(im=>{const s=sets[k],x=gl.createTexture();s.ar=im.width/im.height;s.w=im.width;s.h=im.height;gl.activeTexture(gl.TEXTURE15);gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);s.tex[i]=x;
+  const c=document.createElement('canvas');c.width=120;c.height=Math.round(120/s.ar);const g=c.getContext('2d');g.drawImage(im,0,0,c.width,c.height);s.px[i]=g.getImageData(0,0,c.width,c.height);s.ready[i]=true;wake();place()})})};
+let detail=1,slow=0,lastT=0;
+const size=()=>{const r=Math.min(devicePixelRatio||1,2,2200/Math.max(innerWidth,innerHeight))*detail;cv.width=Math.round(innerWidth*r);cv.height=Math.round(innerHeight*r);now=kind();load(now);if(strip)write();wake();place()};
+const fit=()=>{const a=cv.width/cv.height,s=sets[now];return a>s.ar?[1,s.ar/a]:[a/s.ar,1]};
+const place=()=>{const s=sets[now];if(!s.ready.some(Boolean))return;const[a,b]=fit(),[x0,x1,y0,y1]=DOOR[now],X=u=>((u-.5)/a+.5)*innerWidth,Y=v=>((v-.5)/b+.5)*innerHeight,w=Math.max(48,X(x1)-X(x0)),h=Math.max(56,Y(y1)-Y(y0));Object.assign(door.style,{left:(X(x0)+X(x1)-w)/2+'px',top:(Y(y0)+Y(y1)-h)/2+'px',width:w+'px',height:h+'px'});const n=document.getElementById('in'),H=Y(y1)-Y(y0);n.style.fontSize=Math.min(44,Math.max(17,H*.27))+'px';n.style.left=(w+X(x1)-X(x0))/2+Math.max(5,H*.1)+'px'};
+const near=new Float32Array(M);let over=-1;
+const smooth=x=>x*x*(3-2*x);
+const set=(i,v,delay=0,ms=700)=>{want[i]=v;from[i]=level[i];begin[i]=performance.now()+delay;dur[i]=calm?300:ms;wake()};
+function frame(t){raf=0;const s=sets[now];let busy=false,any=false;
+ for(let i=0;i<M;i++){
+  if(level[i]!==want[i]){busy=true;if(want[i]&&!s.ready[i])begin[i]=Math.max(begin[i],t);const k=Math.min(1,Math.max(0,(t-begin[i])/dur[i]));if(k>0)level[i]=k===1?want[i]:from[i]+(want[i]-from[i])*smooth(k)}
+  if(level[i]>0)any=true;
+  shown[i]=s.ready[i]?(i<N?level[i]**1.6:level[i]):0;
+  gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,s.tex[i]||null)}
+ // the light under the pointer comes up a little, and one that is off glimmers
+ for(let i=0;i<N;i++){const to=on&&over===i?1:0;if(near[i]!==to){busy=true;near[i]+=(to-near[i])*(1-Math.exp(-Math.min(60,Math.max(0,t-lastT))/(to?130:300)));if(Math.abs(near[i]-to)<.004)near[i]=to}if(near[i]&&s.ready[i])shown[i]=shown[i]*(1+near[i]*(i===N-1?.12:.38))+near[i]*(i===N-1?.02:.05)*(1-level[i])}
+ for(const w of said)if(w.v!==w.want){busy=true;const k=Math.min(1,Math.max(0,(t-w.t)/w.ms));if(k>0)w.v=k===1?w.want:w.from+(w.want-w.from)*smooth(k)}
+ if(!calm)shown[3]*=.88+.07*Math.sin(t*.011)+.05*Math.sin(t*.0273+1)+.04*Math.sin(t*.0061);
+ const fr=FIRE[now],gr=GLOW[now],ft=calm?12:t/1000%997;
+ if(s.w){canvasFor(s.w,s.h);gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.viewport(0,0,PW,PH);gl.useProgram(LIT.p);
+  gl.uniform1f(LIT.u('ft'),ft);gl.uniform2f(LIT.u('dr'),DOOR[now][0],DOOR[now][1]);gl.uniform4f(LIT.u('ga'),...gr.slice(0,4));gl.uniform4f(LIT.u('gb'),...gr.slice(4));gl.uniform1fv(LIT.u('w'),shown);gl.drawArrays(gl.TRIANGLES,0,3);
+  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,cv.width,cv.height);gl.useProgram(WATER.p);gl.activeTexture(gl.TEXTURE14);gl.bindTexture(gl.TEXTURE_2D,pic);
+  const c=CAMERA[now],u=WATER.u,f=fit();sea.forEach((w,i)=>wv.set([w.x,w.y,(w.p-w.o*t/1000)%6.2831853,w.a],i*4));for(let i=0;i<DROPS;i++){const age=fell[i]?(t-fell[i])/1000:0;drops[i*3+2]=age>0&&age<9?age:0}
+  gl.uniform1f(u('ft'),ft);gl.uniform3f(u('say'),strip,0,innerWidth/innerHeight);gl.uniform1f(u('loud'),said[0].v);gl.uniform2f(u('fit'),...f);gl.uniform2fv(u('pe'),POOL[now]);gl.uniform4f(u('fa'),...fr.slice(0,4));gl.uniform4f(u('fb'),...fr.slice(4));gl.uniform4fv(u('wv'),wv);gl.uniform3fv(u('drop'),drops);gl.uniform1fv(u('hit'),hits);
+  for(const k of'CRUF')gl.uniform3f(u(k),...c[k]);gl.uniform2f(u('T'),...c.T);gl.uniform1f(u('fw'),shown[3]);gl.uniform1f(u('gust'),calm?0:1);gl.uniform1f(u('rough'),calm?0:.0012);gl.uniform1f(u('px'),cv.height/(2*c.T[1]*f[1]));gl.drawArrays(gl.TRIANGLES,0,3)}
+ if(bird)fly(t);
+ // ease off the sharpness on machines that can't keep up
+ if(any&&lastT&&t-lastT<400){slow+=t-lastT>30?1:-.5;slow=Math.max(0,slow);if(slow>45&&detail>.45){detail*=.8;slow=0;size()}}lastT=t;
+ if(busy||(any&&!calm))wake()}
+const wake=()=>{raf||=requestAnimationFrame(frame)};
+// Back at the single button, everything starts over, hints included
+const state=v=>{on=v;if(!v){switched=touched=false;lamps=birds=0;mine=-1;clearTimeout(lampTimer);clearTimeout(birdTimer)}root.classList.toggle('on',v);btn.setAttribute('aria-pressed',v);btn.setAttribute('aria-label',v?'Turn off the house':'Turn on the house')};
+btn.onclick=()=>{state(!on);clearTimeout(lampTimer);clearTimeout(birdTimer);over=mine=-1;if(on){lampTimer=setTimeout(lamp,calm?3000:15800);if(!calm)birdTimer=setTimeout(visit,20500)}on?say(0,1,calm?0:12000,2600):say(0,0,0,700);for(let i=0;i<N;i++)on?set(i,1,calm?0:500+DELAY[i],RISE[i]):set(i,0,calm?0:(N-1-i)*170,900);on?set(N,AJAR,calm?0:12200,1600):set(N,0,0,500);clearTimeout(glow);if(!on)door.classList.remove('lit');else if(touch)glow=setTimeout(()=>on&&door.classList.add('lit'),calm?300:12800)};let glow;
+const touch=matchMedia('(hover:none)').matches;
+const open=()=>{if(on){set(N,1,0,750);door.classList.add('lit')}},shut=()=>{if(on)set(N,AJAR,300,900);if(!touch)door.classList.remove('lit')};
+door.onpointerenter=door.onfocus=door.onpointerdown=open;door.onpointerleave=e=>{if(e.pointerType==='mouse')shut();else setTimeout(shut,1800)};door.onblur=shut;
+// Left alone, the house shows what it can do: a lamp switches itself, and once in a while a swallow
+// comes down to drink from the pool. The lamp stops once the visitor has switched one, and the swallow comes less often once they have touched the water.
+let switched=false,touched=false,mine=-1,lampTimer=0,birdTimer=0,lamps=0,birds=0,bird=null;
+const lamp=()=>{const i=[5,4,6].map((_,k,a)=>a[(k+lamps)%3]).find(i=>want[i]===1&&level[i]===1&&i!==over);if(on&&!switched&&lamps<5){if(i!==undefined&&!document.hidden){lamps++;mine=i;set(i,0,0,320);setTimeout(()=>{if(on&&mine===i)set(i,1,0,600);mine=-1},1150)}lampTimer=setTimeout(lamp,15000)}};
+const SPOTS={wide:[[.47,.765],[.57,.785],[.44,.8]],tall:[[.5,.665],[.42,.7],[.56,.68]]},air=document.getElementById('air'),sky=air.getContext('2d');
+const visit=()=>{if(!on)return;if(!document.hidden&&sets[now].w){const p=SPOTS[now][birds%3],[a,b]=fit(),at=water(((p[0]-.5)/a+.5)*innerWidth,((p[1]-.5)/b+.5)*innerHeight);bird={at,way:birds%2?-1:1,t0:performance.now()+2900,wet:0,kind:now};birds++;wake()}birdTimer=setTimeout(visit,touched?90000:50000)};
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],unit=a=>{const l=Math.hypot(...a);return a.map(v=>v/l)},mixv=(p,...q)=>p.map((v,i)=>q.reduce((s,[k,w])=>s+w[i]*k,v));
+// Down in a long curve, one touch, then up and away over the roof
+const path=(b,t)=>{const c=CAMERA[b.kind],f=unit([c.F[0],c.F[1],0]),x=t*4.3*b.way,y=t<0?-.5*t:.7*t+.8*t*t,h=t<0?5.2*(1-Math.exp(-t*t/2.4)):7.5*(1-Math.exp(-t*t/4.2));return[b.at[0]+c.R[0]*x+f[0]*y,b.at[1]+c.R[1]*x+f[1]*y,.0+h]};
+const BODY=[[.09,0],[.07,.013],[.03,.021],[-.03,.017],[-.075,.007],[-.075,-.007],[-.03,-.017],[.03,-.021],[.07,-.013]];
+function fly(t){const W=innerWidth,H=innerHeight,q=Math.min(devicePixelRatio||1,2);if(air.width!==Math.round(W*q)||air.height!==Math.round(H*q)){air.width=Math.round(W*q);air.height=Math.round(H*q)}
+ sky.setTransform(q,0,0,q,0,0);sky.clearRect(0,0,W,H);const b=bird,T=(t-b.t0)/1000;if(!on||T>3.6||b.kind!==now){bird=null;return}
+ const c=CAMERA[now],[fa,fb]=fit(),eye=p=>{const d=p.map((v,i)=>v-c.C[i]),z=d[0]*c.F[0]+d[1]*c.F[1]+d[2]*c.F[2],k=(m,s)=>(d[0]*m[0]+d[1]*m[1]+d[2]*m[2])/(z*s*2);return[(k(c.R,c.T[0])/fa+.5)*W,(.5-k(c.U,c.T[1])/fb)*H,z]};
+ const P=path(b,T),A=path(b,T-.02),B=path(b,T+.02),v=unit(B.map((x,i)=>x-A[i])),side=unit(cross(v,[0,0,1])),turn=b.way*(T>0?.55*Math.min(1,T*1.2):-.35*Math.min(1,-T))*-1,
+ r=mixv([0,0,0],[Math.cos(turn),side],[Math.sin(turn),[0,0,1]]),r2=unit(r),up=unit(cross(r2,v)),S=2;
+ // it beats its wings in bursts, and holds them high as it touches the water
+ const glide=Math.exp(-(T*T)/.1)+.55*Math.max(0,Math.sin(T*2.1+1))**4*(Math.abs(T)>.6?1:0),g=Math.min(1,glide),beat=T*31,in1=(1-g)*(.12+.62*Math.sin(beat))+g*.62,out=(1-g)*(.05+.8*Math.sin(beat-.75))+g*.3;
+ const at=(a,s,h)=>mixv(P,[a*S,v],[s*S,r2],[h*S,up]);
+ const faces=[];const add=(pts,k)=>{const n=unit(cross(pts[1].map((x,i)=>x-pts[0][i]),pts[2].map((x,i)=>x-pts[0][i])));faces.push([pts,k,Math.abs(n[1])*.7+Math.abs(n[2])*.3])};
+ for(const s of[1,-1]){const w=(a,l)=>{const i=Math.min(l,.085),o=l-i;return at(a,s*(.012+i*Math.cos(in1)+o*Math.cos(out)),i*Math.sin(in1)+o*Math.sin(out))};
+  add([w(.042,0),w(.066,.05),w(.062,.085),w(-.012,.085),w(-.032,.04),w(-.044,0)],1);add([w(.062,.085),w(.034,.14),w(-.062,.222),w(-.036,.14),w(-.012,.085)],1);
+  add([at(-.06,s*.007,0),at(-.1,s*.02,0),at(-.17,s*.042,.004),at(-.098,s*.004,0),at(-.06,0,0)],1)}
+ add(BODY.map(([a,w])=>at(a,w,0)),1);add(BODY.map(([a,w])=>at(a,0,w)),1);
+ const lit=.9*Math.exp(-Math.max(0,P[2]-1)*.35);const paint=(flip,alpha)=>{for(const[pts,,l]of faces){sky.beginPath();pts.forEach((p,i)=>{const e=eye(flip?[p[0],p[1],-.06-p[2]]:p);i?sky.lineTo(e[0],e[1]):sky.moveTo(e[0],e[1])});sky.closePath();const k=(.12+.88*l)**2;sky.fillStyle=sky.strokeStyle=flip?`rgb(6 7 10/${alpha})`:`rgb(${10+lit*k*150|0} ${11+lit*k*104|0} ${16+lit*k*66|0}/${alpha})`;sky.fill();sky.lineWidth=.6;sky.lineJoin='round';sky.stroke()}};
+ const m=eye([P[0],P[1],-.06-P[2]]);if(pond((m[0]/W-.5)*fa+.5,(m[1]/H-.5)*fb+.5))paint(true,.55*Math.exp(-P[2]*.45));paint(false,1);
+ // the touch, a short trail of smaller ones, and a few flecks of water
+ for(const[i,when,hard]of[[0,0,1.6],[1,.07,.7],[2,.15,.4]])if(b.wet===i&&T>=when){b.wet++;ring(path(b,when),hard);if(!i)b.spray=Array.from({length:9},(_,k)=>[P,mixv([0,0,0],[1.1+Math.random()*1.6,v],[(Math.random()-.5)*1,side],[.7+Math.random()*1.1,[0,0,1]])])}
+ if(b.spray&&T<.6)for(const[p,u]of b.spray){const z=p[2]+u[2]*T-4.9*T*T;if(z<-.03)continue;const e=eye([p[0]+u[0]*T,p[1]+u[1]*T,z]);sky.fillStyle='rgb(255 222 180/.8)';sky.beginPath();sky.arc(e[0],e[1],Math.max(.6,.011*W/(e[2]*1.47*fa)),0,7);sky.fill()}
+}
+const pond=(x,y)=>{const[a,b,c,d,e,f]=POOL[now],h=(p,q,r,s)=>(r-p)*(y-q)-(s-q)*(x-p);return h(a,b,c,d)>0&&h(c,d,e,f)>0};
+const water=(px,py)=>{const c=CAMERA[now],[a,b]=fit(),X=(px/innerWidth-.5)*a*2*c.T[0],Y=(.5-py/innerHeight)*b*2*c.T[1],r=[0,1,2].map(i=>c.F[i]+c.R[i]*X+c.U[i]*Y),t=(-.03-c.C[2])/r[2];return[c.C[0]+r[0]*t,c.C[1]+r[1]*t]};
+const ring=([x,y],hard=1)=>{const i=nextDrop;drops[i*3]=x;drops[i*3+1]=y;hits[i]=hard;fell[i]=performance.now();nextDrop=(i+1)%DROPS;wake()};
+const splash=e=>ring(water(e.clientX,e.clientY));
+// press any part of the picture to switch the light that falls there
+const pick=e=>{const s=sets[now],[a,b]=fit(),x=.5+(e.clientX/innerWidth-.5)*a,y=.5+(e.clientY/innerHeight-.5)*b;if(pond(x,y))return -2;const f=FIRE[now];if(x>f[0]&&x<f[0]+f[2]&&y>f[1]-.02&&y<f[1]+.03)return 3;let best=-1,m=.012;
+ for(let i=0;i<N;i++){const p=s.px[i];if(!p)continue;const c=Math.min(p.width-1,x*p.width|0),r=Math.min(p.height-1,y*p.height|0),o=(r*p.width+c)*4,l=((p.data[o]+p.data[o+1]+p.data[o+2])/765)**2.4*6*(i===N-1?.5:1);if(l>m){m=l;best=i}}return best};
+cv.onclick=e=>{if(!on)return;const i=pick(e);if(i===-2){touched=true;return splash(e)}if(i<0)return;switched=true;if(i===mine)mine=-1;set(i,want[i]?0:1,0,i===N-1?1800:650);if(want.slice(0,N).every(v=>!v)){state(false);say(0,0,0,700);door.classList.remove('lit');set(N,0,0,500)}};
+cv.onpointermove=e=>{const i=on?pick(e):-1;cv.style.cursor=i!==-1?'pointer':'';if(e.pointerType==='mouse'&&i!==over){over=i;wake()}};
+cv.onpointerleave=()=>{over=-1;wake()};
+addEventListener('resize',size);cv.addEventListener('webglcontextlost',()=>location.reload());size();
+}
+}
+</script>
+<noscript><style>body{background:#000 url(img/wide-all.jpg) center/cover}#home{display:none}</style></noscript>
+</body>
+</html>
