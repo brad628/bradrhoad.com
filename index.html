@@ -161,7 +161,7 @@ const size=()=>{CW=WW();CH=HH();const r=Math.min(devicePixelRatio||1,2,2200/Math
 const fit=()=>crop(now);
 let seen=false;
 const place=()=>{const s=sets[now];if(seen){const f=fit();root.style.setProperty('--rest',Math.max(-.12,Math.min(.12,(LIVING[now]-f[3])/f[1]))*HH()+'px')}if(!s.ready.some(Boolean))return;const[a,b,mx,my]=fit(),[x0,x1,y0,y1]=DOOR[now],X=u=>((u-mx)/a+.5)*WW(),Y=v=>((v-my)/b+.5)*HH(),w=Math.max(48,X(x1)-X(x0)),h=Math.max(56,Y(y1)-Y(y0));Object.assign(door.style,{left:(X(x0)+X(x1)-w)/2+'px',top:(Y(y0)+Y(y1)-h)/2+'px',width:w+'px',height:h+'px'});const n=document.getElementById('in'),H=Y(y1)-Y(y0);n.style.fontSize=Math.min(44,Math.max(17,H*.27))+'px';n.style.left=(w+X(x1)-X(x0))/2+Math.max(5,H*.1)+'px'};
-const near=new Float32Array(M);let over=-1,built=false;
+const near=new Float32Array(M);let over=-1,built=false,rest=-1;
 const smooth=x=>x*x*(3-2*x);
 const set=(i,v,delay=0,ms=700)=>{want[i]=v;from[i]=level[i];begin[i]=performance.now()+delay;dur[i]=calm?300:ms;wake()};
 let drew=0;function frame(t){raf=0;drew=performance.now();if(CW!==WW()||CH!==HH())size();const s=sets[now];let busy=false,any=false;
@@ -171,7 +171,7 @@ let drew=0;function frame(t){raf=0;drew=performance.now();if(CW!==WW()||CH!==HH(
   shown[i]=s.ready[i]?(i<N?level[i]**1.6:level[i]):0;
   gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,s.tex[i]||null)}
  // the light under the pointer comes up a little, and one that is off glimmers
- for(let i=0;i<N;i++){const to=on&&built&&over===i?1:0;if(near[i]!==to){busy=true;near[i]+=(to-near[i])*(1-Math.exp(-Math.min(60,Math.max(0,t-lastT))/(to?130:300)));if(Math.abs(near[i]-to)<.004)near[i]=to}if(near[i]&&s.ready[i])shown[i]=shown[i]*(1+near[i]*(i===N-1?.12:.38))+near[i]*(i===N-1?.02:.05)*(1-level[i])}
+ for(let i=0;i<N;i++){const to=on&&built&&over===i&&rest!==i?1:0;if(near[i]!==to){busy=true;near[i]+=(to-near[i])*(1-Math.exp(-Math.min(60,Math.max(0,t-lastT))/(to||rest===i?130:300)));if(Math.abs(near[i]-to)<.004)near[i]=to}if(near[i]&&s.ready[i])shown[i]=shown[i]*(1+near[i]*(i===N-1?.12:.38))+near[i]*(i===N-1?.02:.05)*(1-level[i])}
  for(const w of said)if(w.v!==w.want){busy=true;const k=Math.min(1,Math.max(0,(t-w.t)/w.ms));if(k>0)w.v=k===1?w.want:w.from+(w.want-w.from)*smooth(k)}
  if(!calm)shown[FI]*=.88+.07*Math.sin(t*.011)+.05*Math.sin(t*.0273+1)+.04*Math.sin(t*.0061);if(!calm)shown[FR]*=.88+.07*Math.sin(t*.0093+2)+.05*Math.sin(t*.031)+.04*Math.sin(t*.0052+4);
  const fr=FIRE[now],ro=ROUND[now],ft=calm?12:t/1000%997;
@@ -232,13 +232,13 @@ const pond=(x,y)=>{const m=sets[now].shore;return !!m&&x>=0&&x<=1&&y>=0&&y<=1&&m
 const water=(px,py)=>{const c=CAMERA[now],[a,b,mx,my]=fit(),X=((px/WW()-.5)*a+mx-.5)*2*c.T[0]+c.O[0],Y=((.5-py/HH())*b+.5-my)*2*c.T[1]+c.O[1],r=[0,1,2].map(i=>c.F[i]+c.R[i]*X+c.U[i]*Y),t=(-.03-c.C[2])/r[2];return[c.C[0]+r[0]*t,c.C[1]+r[1]*t]};
 const ring=([x,y],hard=1)=>{const i=nextDrop;drops[i*3]=x;drops[i*3+1]=y;hits[i]=hard;fell[i]=performance.now();nextDrop=(i+1)%DROPS;wake()};
 const splash=e=>ring(water(e.clientX,e.clientY));
-// press any part of the picture to switch the light that falls there
+// press any part of the picture to switch the light that falls there. A click ends the glow under the pointer until it leaves and comes back
 const pick=e=>{const s=sets[now],[a,b,mx,my]=fit(),x=mx+(e.clientX/WW()-.5)*a,y=my+(e.clientY/HH()-.5)*b;if(pond(x,y))return -2;const f=FIRE[now];if(x>f[0]&&x<f[0]+f[2]&&y>f[1]-.02&&y<f[1]+.03)return FI;const g=ROUND[now];if(x>g[0]-.4*g[2]&&x<g[0]+1.4*g[2]&&y>g[1]-.02&&y<g[1]+.03)return FR;let best=-1,m=.004;
  for(let i=0;i<N;i++){const p=s.px[i];if(!p)continue;const q=3;let l=0;for(let v=-q;v<=q;v++)for(let h=-q;h<=q;h++){const c=Math.max(0,Math.min(p.width-1,(x*p.width|0)+h)),r=Math.max(0,Math.min(p.height-1,(y*p.height|0)+v)),o=(r*p.width+c)*4;l+=((p.data[o]+p.data[o+1]+p.data[o+2])/765)**2.4*6*(i===N-1?.5:1)}l/=(2*q+1)**2;if(l>m&&(i<N-1||l>.02)){m=l;best=i}}return best};
 const quiet=()=>{switched=true;clearTimeout(lampTimer);if(mine>=0){set(mine,1,0,300);mine=-1}};door.addEventListener('click',quiet);
-cv.onclick=e=>{if(!on)return;quiet();const i=pick(e);if(i===-2){touched=true;return splash(e)}if(i<0)return;switched=true;if(i===mine)mine=-1;set(i,want[i]?0:1,0,i===N-1?1800:650);if(want.slice(0,N).every(v=>!v)){state(false);say(0,0,0,700);door.classList.remove('lit');set(N,0,0,500)}};
-cv.onpointermove=e=>{const i=on?pick(e):-1;cv.style.cursor=built&&i!==-1?'pointer':'';if(e.pointerType==='mouse'&&i!==over){over=i;wake()}};
-cv.onpointerleave=()=>{over=-1;wake()};
+cv.onclick=e=>{if(!on)return;quiet();const i=pick(e);if(i===-2){touched=true;return splash(e)}if(i<0)return;switched=true;over=rest=i;if(i===mine)mine=-1;set(i,want[i]?0:1,0,i===N-1?1800:650);if(want.slice(0,N).every(v=>!v)){state(false);say(0,0,0,700);door.classList.remove('lit');set(N,0,0,500)}};
+cv.onpointermove=e=>{const i=on?pick(e):-1;cv.style.cursor=built&&i!==-1?'pointer':'';if(e.pointerType==='mouse'&&i!==over){over=i;rest=-1;wake()}};
+cv.onpointerleave=()=>{over=rest=-1;wake()};
 addEventListener('resize',wake);if(window.ResizeObserver)new ResizeObserver(wake).observe(cv);
 // If drawing ever stalls or the graphics give out, carry on, or fall back to the still picture
 setInterval(()=>{if(!document.hidden&&(CW!==WW()||CH!==HH()||on&&!calm)&&performance.now()-drew>900){cancelAnimationFrame(raf);raf=0;frame(performance.now())}},600);
